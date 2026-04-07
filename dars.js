@@ -1,5 +1,8 @@
 //Find Avarage
 function findAverage(array) {
+    if (array.length === 0) {
+        return 0;
+    }
     const arrayNumber = array.reduce((a, b) => {
         return a + b
     }, 0)
